@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "oresat0-minusz-end-cap-import-fps") (type "KiCad") (uri "${KIPRJMOD}/oresat0-minusz-end-cap-import-fps.pretty") (options "kicad_import_cache=1") (descr ""))
+)
